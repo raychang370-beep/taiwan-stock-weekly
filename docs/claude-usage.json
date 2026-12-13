@@ -1,17 +1,17 @@
 {
   "latest": {
-    "readAt": "2026-12-06 20:08",
+    "readAt": "2026-12-13 22:07",
     "plan": "Pro",
     "windows": [
       {
         "label": "目前工作階段（5 小時）",
         "percentUsed": 2,
-        "resetsAt": "2026-12-07 01:00"
+        "resetsAt": "2026-12-14 03:00"
       },
       {
         "label": "本週（所有模型）",
-        "percentUsed": 2,
-        "resetsAt": "2026-12-07 05:00"
+        "percentUsed": 3,
+        "resetsAt": "2026-12-14 05:00"
       }
     ]
   },
@@ -77,6 +77,22 @@
           "label": "本週（所有模型）",
           "percentUsed": 2,
           "resetsAt": "2026-12-07 05:00"
+        }
+      ]
+    },
+    {
+      "readAt": "2026-12-13 22:07",
+      "plan": "Pro",
+      "windows": [
+        {
+          "label": "目前工作階段（5 小時）",
+          "percentUsed": 2,
+          "resetsAt": "2026-12-14 03:00"
+        },
+        {
+          "label": "本週（所有模型）",
+          "percentUsed": 3,
+          "resetsAt": "2026-12-14 05:00"
         }
       ]
     }
